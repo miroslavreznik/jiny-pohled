@@ -51,7 +51,6 @@ h1, h2, p { margin: 0; }
 .primary:hover { background: var(--button-hover); }
 .secondary { background: transparent; color: var(--ink); border-color: var(--line); }
 .secondary:hover { background: color-mix(in srgb, var(--ink) 5%, var(--paper)); }
-.linkedin { min-height: 44px; display: inline-flex; align-items: center; font-size: .875rem; color: var(--soft); }
 .feedback { min-height: 1.6em; color: var(--soft); font-size: .875rem; }
 .manual-copy { margin-block: 1rem; }
 .manual-copy label { display: grid; gap: .35rem; font-size: .875rem; }

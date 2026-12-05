@@ -26,6 +26,6 @@ The preview runs at http://127.0.0.1:4173/jiny-pohled/.
 
 A push to `main` starts GitHub Actions, which builds `dist/` and publishes it to GitHub Pages. The generated `dist/` directory is ignored by Git. Commit the generated PNG images under `public/assets/share/` with the content so CI can publish them on Linux.
 
-Each story has a static page at `/pribeh/<id>/`. Titles, text and Open Graph metadata are present in the initial HTML for readers and social crawlers. The share button opens the device's share sheet or copies the link. The LinkedIn link opens the post composer.
+Each story has a static page at `/pribeh/<id>/`. Titles, text and Open Graph metadata are present in the initial HTML for readers and social crawlers. The single Share button opens the device's share sheet or copies the link.
 
 Instrument Serif and Barlow use the SIL Open Font License. Their licenses are included under `scripts/fonts/`.

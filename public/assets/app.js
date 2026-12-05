@@ -57,8 +57,6 @@ function display(id, updateUrl = true) {
   get('intro').hidden = true;
   get('message').hidden = false;
   get('share').hidden = false;
-  get('linkedin').hidden = false;
-  get('linkedin').href = `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(storyUrl(id))}`;
   get('next-label').textContent = position === order.length - 1 ? 'Shuffle again' : 'Next story';
   get('position').textContent = `${position + 1} of ${order.length}`;
   get('feedback').textContent = '';

@@ -92,8 +92,7 @@ function renderPage(message) {
     </div>
     <div class="actions">
       <button class="button primary" type="button" id="jp-next" aria-controls="jp-reading" hidden><span id="jp-next-label">Show me a story</span></button>
-      <button class="button secondary" type="button" id="jp-share" hidden>Share this story</button>
-      <a class="linkedin" id="jp-linkedin" target="_blank" rel="noopener noreferrer" hidden>Share on LinkedIn</a>
+      <button class="button secondary" type="button" id="jp-share" hidden>Share</button>
     </div>
     <p class="feedback" id="jp-feedback" role="status" aria-live="polite"></p>
     <div class="manual-copy" id="jp-manual-copy" hidden><label>Story link<input id="jp-copy-url" type="url" readonly></label></div>
