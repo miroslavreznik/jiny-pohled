@@ -1,20 +1,20 @@
-# Jiný pohled
+# Another Perspective
 
-Česká stránka s jedním ověřeným údajem a krátkým skutečným příběhem na kliknutí.
+One verified fact and a short true story from everyday life, one click at a time.
 
-Veřejný web je na https://miroslavreznik.github.io/jiny-pohled/.
+Visit [Another Perspective](https://miroslavreznik.github.io/jiny-pohled/).
 
-## Obsah a zdroje
+## Content and sources
 
-`messages.json` obsahuje všechny zprávy. Každá má stabilní `id`, titulek, číslo, vysvětlení, krátký příběh a samostatné odkazy na oba původní zdroje. Rok patří přímo do textu údaje, pokud ho zdroj uvádí. Texty jsou české parafráze reportáží, se zachováním jejich časového kontextu.
+`messages.json` contains every story. Each has a stable `id`, title, number, explanation, short story and separate links to the original sources for the fact and the story. Include the data year in the fact when the source provides it. Stories are concise English paraphrases of published accounts, preserving their time context.
 
-Při doplňování zachovejte existující identifikátory. Nové zprávy přidávejte s novými identifikátory. Rozpracované kolo si prohlížeč pamatuje v `localStorage` a nové položky doplní mezi zbývající zprávy. Při dalším kole se pořadí zamíchá.
+Keep existing identifiers when adding content. Give new stories new identifiers. The browser remembers the current round in `localStorage` and appends newly added stories to those still unread. Each new round is shuffled.
 
-## Úpravy a publikace
+## Editing and publishing
 
-Stačí Node.js 22 nebo novější. Projekt používá standardní knihovnu Node a fonty uložené v repozitáři.
+Use Node.js 22 or newer. The project uses the Node standard library and fonts bundled in the repository.
 
-Po změně textů vygenerujte na Windows sdílecí obrázky. Generátor využívá PowerShell a System.Drawing.
+After changing the text, regenerate the social images on Windows. The generator uses PowerShell and System.Drawing.
 
 ```powershell
 node scripts/share-images.mjs
@@ -22,10 +22,10 @@ npm run build
 npm run preview
 ```
 
-Náhled běží na http://127.0.0.1:4173/jiny-pohled/.
+The preview runs at http://127.0.0.1:4173/jiny-pohled/.
 
-Commit do `main` spustí GitHub Actions. Workflow sestaví obsah `dist/` a publikuje ho na GitHub Pages. Složka `dist/` se do zdrojového repozitáře neukládá. Vygenerované PNG obrázky v `public/assets/share/` se commitují společně s obsahem, takže CI je může publikovat i na Linuxu.
+A push to `main` starts GitHub Actions, which builds `dist/` and publishes it to GitHub Pages. The generated `dist/` directory is ignored by Git. Commit the generated PNG images under `public/assets/share/` with the content so CI can publish them on Linux.
 
-Každý příběh má samostatnou statickou stránku `/pribeh/<id>/`. Titulek, text a Open Graph metadata jsou v původním HTML, aby byly dostupné čtenářům i robotům sociálních sítí. Tlačítko sdílení otevře nabídku zařízení, případně zkopíruje odkaz. Odkaz na LinkedIn otevře formulář příspěvku.
+Each story has a static page at `/pribeh/<id>/`. Titles, text and Open Graph metadata are present in the initial HTML for readers and social crawlers. The share button opens the device's share sheet or copies the link. The LinkedIn link opens the post composer.
 
-Fonty Instrument Serif a Barlow jsou pod licencí SIL Open Font License. Jejich licence jsou přiložené ve složce `scripts/fonts/`.
+Instrument Serif and Barlow use the SIL Open Font License. Their licenses are included under `scripts/fonts/`.

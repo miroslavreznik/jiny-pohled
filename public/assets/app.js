@@ -59,11 +59,11 @@ function display(id, updateUrl = true) {
   get('share').hidden = false;
   get('linkedin').hidden = false;
   get('linkedin').href = `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(storyUrl(id))}`;
-  get('next-label').textContent = position === order.length - 1 ? 'Zamíchat nové kolo' : 'Další zpráva';
-  get('position').textContent = `${position + 1} z ${order.length}`;
+  get('next-label').textContent = position === order.length - 1 ? 'Shuffle again' : 'Next story';
+  get('position').textContent = `${position + 1} of ${order.length}`;
   get('feedback').textContent = '';
   get('manual-copy').hidden = true;
-  document.title = `${message.title} · Jiný pohled`;
+  document.title = `${message.title} · Another Perspective`;
   document.querySelector('link[rel="canonical"]').href = storyUrl(id);
   if (updateUrl) history.replaceState(null, '', new URL(storyUrl(id)).pathname);
 }
@@ -87,7 +87,7 @@ async function shareMessage() {
   const url = storyUrl(displayedId);
   if (navigator.share) {
     try {
-      await navigator.share({ title: `${message.title} · Jiný pohled`, url });
+      await navigator.share({ title: `${message.title} · Another Perspective`, url });
       return;
     } catch (error) {
       if (error.name === 'AbortError') return;
@@ -95,13 +95,13 @@ async function shareMessage() {
   }
   try {
     await navigator.clipboard.writeText(url);
-    get('feedback').textContent = 'Odkaz na příběh je zkopírovaný.';
+    get('feedback').textContent = 'Story link copied.';
   } catch {
     get('copy-url').value = url;
     get('manual-copy').hidden = false;
     get('copy-url').focus();
     get('copy-url').select();
-    get('feedback').textContent = 'Odkaz si můžeš zkopírovat z pole.';
+    get('feedback').textContent = 'You can copy the link below.';
   }
 }
 

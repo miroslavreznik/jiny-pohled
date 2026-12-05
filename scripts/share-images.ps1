@@ -101,7 +101,7 @@ function Save-ShareImage([string]$Id, $Message) {
     try {
         if ($Message) {
             $graphics.Clear($pale)
-            Draw-TextBlock $graphics 'Jiný pohled' $sansSemibold 34 34 $green 72 48 1056 55
+            Draw-TextBlock $graphics 'Another Perspective' $sansSemibold 34 34 $green 72 48 1056 55
             Draw-Number $graphics $Message.number
             Draw-TextBlock $graphics $Message.fact $sans 40 29 $ink 76 352 1048 154
             $pen = [System.Drawing.Pen]::new($sage, 1)
@@ -109,9 +109,9 @@ function Save-ShareImage([string]$Id, $Message) {
             Draw-TextBlock $graphics $Message.title $sansSemibold 34 27 $green 76 551 1048 50
         } else {
             $graphics.Clear($green)
-            Draw-TextBlock $graphics 'Jiný pohled' $sansSemibold 34 34 $pale 72 48 1056 55
-            Draw-TextBlock $graphics 'Jak se žije jinde?' $serif 142 110 $pale 72 164 1056 260
-            Draw-TextBlock $graphics 'Ověřené údaje a krátké příběhy ze života.' $sans 39 34 $pale 76 455 1048 65
+            Draw-TextBlock $graphics 'Another Perspective' $sansSemibold 34 34 $pale 72 48 1056 55
+            Draw-TextBlock $graphics 'How do others live?' $serif 142 110 $pale 72 164 1056 260
+            Draw-TextBlock $graphics 'Verified facts and short stories from everyday life.' $sans 39 34 $pale 76 455 1048 65
             Draw-TextBlock $graphics $payload.address $sans 25 21 $pale 76 552 1048 40
         }
         $imagePath = Join-Path $payload.output ($Id + '.png')
@@ -131,9 +131,9 @@ function Save-Favicon {
     try {
         $graphics.TextRenderingHint = [System.Drawing.Text.TextRenderingHint]::AntiAliasGridFit
         $graphics.Clear($green)
-        $measured = $graphics.MeasureString('J', $font, [System.Drawing.PointF]::new(0, 0), $format)
+        $measured = $graphics.MeasureString('A', $font, [System.Drawing.PointF]::new(0, 0), $format)
         $point = [System.Drawing.PointF]::new((128 - $measured.Width) / 2, (128 - $measured.Height) / 2)
-        $graphics.DrawString('J', $font, $brush, $point, $format)
+        $graphics.DrawString('A', $font, $brush, $point, $format)
         $imagePath = Join-Path $payload.output 'favicon.png'
         $canvas.Save($imagePath, [System.Drawing.Imaging.ImageFormat]::Png)
         [Console]::WriteLine($imagePath)
