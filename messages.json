@@ -1,0 +1,110 @@
+[
+  {
+    "id": "elektrina",
+    "title": "Sešit pod žárovkou",
+    "number": "655 milionů",
+    "fact": "lidí na světě nemělo v roce 2024 přístup k elektřině.",
+    "story": "Agripina z Východního Timoru si po setmění dělala úkoly s tátovou baterkou. Jakmile doma zapojili solární panel, vzala sešit a sedla si ven pod novou žárovku.",
+    "statSource": "https://unstats.un.org/sdgs/report/2026/Goal-07/",
+    "storySource": "https://www.undp.org/timor-leste/stories/lighting-dreams"
+  },
+  {
+    "id": "vareni",
+    "title": "Večeře včas",
+    "number": "Zhruba 1 ze 4",
+    "fact": "lidí na světě žil v roce 2024 v domácnosti, která k vaření používala hlavně paliva nebo zařízení znečišťující vzduch.",
+    "story": "Když Marie José ve Rwandě nesehnala dřevo, neměla na čem uvařit. Pak doma začala vařit na bioplynu z kravského hnoje. Jak sama říká, rodina díky tomu jí včas.",
+    "statSource": "https://unstats.un.org/sdgs/report/2026/Goal-07/",
+    "storySource": "https://www.undp.org/rwanda/blog/dung-dinner-biogas-transforming-cooking-energy-rwanda"
+  },
+  {
+    "id": "bryle",
+    "title": "Pohádka před spaním",
+    "number": "Přes 800 milionů",
+    "fact": "lidí má podle WHO potíže se zaostřováním na blízko, se kterými by jim pomohly brýle na čtení.",
+    "story": "Když se Nguyen Thi Trang ve Vietnamu zhoršil zrak, měla problém přečíst i etikety na lécích pro děti. První brýle dostala po vyšetření přímo v práci. Doma zase mohla dětem číst před spaním.",
+    "statSource": "https://www.who.int/news-room/questions-and-answers/item/blindness-and-vision-impairment-refractive-errors",
+    "storySource": "https://www.who.int/news-room/feature-stories/detail/now-i-can-see--nguyen-s-life-changed-with-a-simple-pair-of-eyeglasses"
+  },
+  {
+    "id": "toaleta",
+    "title": "Dveře, které můžeš zavřít",
+    "number": "354 milionů",
+    "fact": "lidí na světě v roce 2024 chodilo na velkou potřebu ven mimo toaletu.",
+    "story": "Lydia Yahuza z Nigérie kvůli tomu chodila do kopců za domem, někdy i v noci. S pomocí místní skupiny si doma vybudovala toaletu. Ulevilo se jí, že se už nemusí bát, že ji někdo uvidí.",
+    "statSource": "https://www.who.int/news-room/fact-sheets/detail/sanitation",
+    "storySource": "https://www.unicef.org/nigeria/stories/she-no-longer-climbs-hill"
+  },
+  {
+    "id": "voda",
+    "title": "Cesta pro jeden kbelík",
+    "number": "Zhruba 1 ze 4",
+    "fact": "lidí na světě neměl v roce 2024 u svého obydlí bezpečnou pitnou vodu dostupnou, kdykoli ji potřeboval.",
+    "story": "Holy na Madagaskaru chodila jako dítě po škole pro vodu po strmé, kluzké cestě. O roky později dostali doma kohoutek a kbelík naplnila za pár minut. Zbylo jí víc času na malý obchod s kávou a pečivem, který má s babičkou.",
+    "statSource": "https://www.who.int/news/item/26-08-2025-1-in-4-people-globally-still-lack-access-to-safe-drinking-water---who--unicef",
+    "storySource": "https://www.wateraid.org/uk/stories/holy"
+  },
+  {
+    "id": "internet",
+    "title": "Videohovor z hor",
+    "number": "Asi 2 miliardy",
+    "fact": "lidí na světě podle odhadu ITU v roce 2026 nepoužívaly internet.",
+    "story": "Lékař Irakli Khvedaguridze býval v zimě jediným obyvatelem gruzínské vesnice Bochorna. V létě 2017 mu technici zapojili internet. Hned po instalaci si přes video popovídal se synem.",
+    "statSource": "https://www.itu.int/itu-d/reports/statistics/2026/10/13/ff26-internet-use/",
+    "storySource": "https://www.itu.int/net4/wsis/forum/2018/Pages/PhotoContest/View/24a3099cd2f44e208fd8fcfef93ca2ad"
+  },
+  {
+    "id": "skola",
+    "title": "Přes řeku do školy",
+    "number": "Asi 10 %",
+    "fact": "dětí na světě ve věku pro první stupeň v roce 2025 nechodilo do školy.",
+    "story": "Saybulu Toroge z Keni nějakou dobu pomáhal rodině s pasením zvířat. Když se vrátil do školy, na cestě tam i zpátky přecházel řeku. Chtěl by se stát lékařem, aby lidé u nich nemuseli za péčí chodit tak daleko.",
+    "statSource": "https://databrowser.uis.unesco.org/",
+    "storySource": "https://www.unicef.org/kenya/stories/crossing-rivers-chasing-dreams-young-scholars-journey-back-school"
+  },
+  {
+    "id": "sluch",
+    "title": "Slyšet vlastní dech",
+    "number": "Asi 430 milionů",
+    "fact": "lidí na světě podle WHO potřebuje rehabilitaci kvůli ztrátě sluchu, která omezuje jejich každodenní život.",
+    "story": "Když Damian z Moldavska dostal kochleární implantát, nové zvuky ho zprvu zahlcovaly. Postupně si na ně zvykal. Jednou večer před spaním řekl mámě, že slyší svůj vlastní dech. A také ten její.",
+    "statSource": "https://www.who.int/en/news-room/fact-sheets/detail/deafness-and-hearing-loss",
+    "storySource": "https://www.unicef.org/moldova/en/stories/when-silence-finds-voice"
+  },
+  {
+    "id": "rodny-list",
+    "title": "Kdy máš narozeniny?",
+    "number": "Přes 200 milionů",
+    "fact": "dětí mladších pěti let na světě podle odhadu UNICEF z roku 2024 nemělo rodný list.",
+    "story": "Jatena Doyo z Etiopie neví přesně, kolik mu je let. Když jeho dcera Jillo dostala rodný list, měl radost, že ona bude při stejné otázce znát odpověď. Datum narození má v dokladu.",
+    "statSource": "https://data.unicef.org/resources/the-right-start-in-life-2024-update/",
+    "storySource": "https://www.unicef.org/ethiopia/stories/reaching-internally-displaced-children-birth-certificate"
+  },
+  {
+    "id": "metro",
+    "title": "Metrem na směnu",
+    "number": "61,5 %",
+    "fact": "obyvatel ve městech sledovaných OSN mělo v roce 2025 veřejnou dopravu v pohodlné docházkové vzdálenosti.",
+    "story": "Simone da Conceição uklízí v nemocnici v São Paulu. Na směny jezdí metrem. Bez téhle linky by se podle svých slov z místa, kde bydlí, nedokázala do nemocnice dostat včas a nemohla by tam pracovat.",
+    "statSource": "https://unstats.un.org/sdgs/report/2026/Goal-11",
+    "storySource": "https://www.worldbank.org/en/news/feature/2025/05/10/el-transporte-publico-ayuda-a-crear-empleos-en-america-latina"
+  },
+  {
+    "id": "vozik",
+    "title": "Z lavičky do města",
+    "number": "Asi 80 milionů",
+    "fact": "lidí na světě podle WHO potřebuje vozík.",
+    "story": "Ljudmyla z Ukrajiny se bez pomoci rodiny pohybovala obtížně. Většinou zůstávala doma nebo seděla na lavičce před domem. Když jí v místní nemocnici dali vozík, mohla vyrazit do města a potkávat se s lidmi.",
+    "statSource": "https://www.who.int/news-room/fact-sheets/detail/assistive-technology",
+    "storySource": "https://www.who.int/europe/news/item/13-03-2024-providing-rapid-access-to-assistive-technology-in-times-of-war---lessons-learned-from-ukraine"
+  },
+  {
+    "id": "spani",
+    "title": "Na čem se vyspat",
+    "number": "Přes 82 milionů",
+    "fact": "lidí po celém světě žilo podle zprávy IDMC na konci roku 2025 mimo domov po nuceném přesídlení uvnitř vlastní země.",
+    "story": "Rodina Naw Say Wah uprchla před boji v Myanmaru. V provizorním přístřešku spali na bambusové podlaze s dekou. Když dostali podložky na spaní, těšila se, že se děti lépe vyspí.",
+    "statSource": "https://api.internal-displacement.org/sites/default/files/publications/documents/2026-idmc-global-report-on-internal-displacement-2026-summary-en.pdf#page=2",
+    "storySource": "https://www.unicef.org/myanmar/stories/after-years-away-home-children-conflict-affected-myanmar-continue-dream"
+  }
+]
